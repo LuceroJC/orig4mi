@@ -1,0 +1,129 @@
+---
+title: "Golden, silver and bronze rectangles from a square"
+description: "Three rectangles named after metals, one folding sequence for all of them: a mark on the centre line, a crease from the corner, and one edge folded onto it. With the proof, and the reason folders and mathematicians mean different things by silver and bronze."
+date: 2026-11-28
+categories: [fold, mathematics, constructions]
+image: images/rectangles-color.png
+---
+
+![](images/rectangles-color.png){fig-alt="The three rectangles: gloden, silver, and bronze" fig-align="center" width="100%"}
+
+
+## Two sets of medals
+
+Ask a folder for a silver rectangle and you will be handed a sheet of A4. In the folding world the silver rectangle is $1:\sqrt2$, the shape that keeps its proportions when cut in half, and the bronze rectangle is $1:\sqrt3$, the one with $30^\circ$ and $60^\circ$ built in. The names come from Britain, where John Cunliffe's booklet for the British Origami Society was simply called *The Silver Rectangle*, and where David Mitchell has designed modular work for years on what he calls bronze rectangles.
+
+Mathematicians hand out the medals differently. For them the silver rectangle is $1 : 1+\sqrt2$ and the bronze is $1 : (3+\sqrt{13})/2$, both far longer and thinner than anything in a ream of office paper. These belong to the family of *metallic means*, a name that goes back to the work of the Argentine mathematician Vera de Spinadel in the 1990s, with the Olympic podium supplying the order of the metals. The two podiums agree only on gold.
+
+This post is about the mathematicians' three. They are less familiar to folders, and they have a property that the root rectangles lack: one folding sequence makes all of them, with only the position of a single mark changing.
+
+## What makes a rectangle metallic
+
+Take a rectangle with short side 1 and long side $\sigma$. Cut $n$ squares off one end. If the piece left over has the same shape as the rectangle you started with, the rectangle is metallic, and $\sigma$ is the $n$-th metallic mean $\sigma_n$.
+
+The leftover measures $1$ by $\sigma - n$, so "same shape" says
+
+$$
+\frac{\sigma}{1} = \frac{1}{\sigma - n},
+\qquad\text{that is,}\qquad
+\sigma^2 = n\sigma + 1,
+\qquad
+\sigma_n = \frac{n + \sqrt{n^2+4}}{2}.
+$$
+
+| $n$ | Name | $\sigma_n$ | Value | $1/\sigma_n = \sigma_n - n$ |
+|:-:|:--|:-:|:-:|:-:|
+| 1 | golden | $(1+\sqrt5)/2$ | 1.618… | 0.618… |
+| 2 | silver | $1+\sqrt2$ | 2.414… | 0.414… |
+| 3 | bronze | $(3+\sqrt{13})/2$ | 3.303… | 0.303… |
+
+![The three rectangles on the same short side. Cut off one, two or three squares and the shaded leftover is a small copy of the whole, turned a quarter turn.](images/three-rectangles.svg){fig-alt="A golden, a silver and a bronze rectangle of equal height, divided into one, two and three unit squares plus a narrow shaded rectangle" fig-align="center" width="75%"}
+
+The cutting can go on for ever. The leftover is itself metallic, so $n$ more squares come off it, then $n$ more off what remains, and the pieces never run out. Written as arithmetic, $\sigma_n = n + 1/\sigma_n$, with the same expression substituted into itself again and again:
+
+$$
+\sigma_n = n + \cfrac{1}{n + \cfrac{1}{n + \cfrac{1}{n + \cdots}}}
+$$
+
+The metallic means are exactly the numbers whose continued fraction repeats a single whole number: all ones for gold, all twos for silver, all threes for bronze.
+
+The last column of the table is what a folder needs. A square of side 1 already has the long side; the job is to find the short one, a strip of height $1/\sigma_n$ along one edge.
+
+## One fold sequence for all three
+
+Hold the square with a corner $O$ at bottom left.
+
+1. Fold the bottom edge to the top edge and unfold. On this centre line, mark the point $P$ at distance $n/4$ of the side from the left edge: the quarter mark for golden, the centre for silver, the three-quarter mark for bronze. Pinches are enough.
+2. Crease the line through $O$ and $P$.
+3. Fold the bottom edge onto the crease of step 2, with the new crease starting at $O$. Call $Q$ the point where it reaches the right edge.
+4. Fold the horizontal through $Q$. The strip below it is the rectangle.
+
+![The sequence for the golden rectangle. For silver and bronze only the position of $P$ in step 1 changes.](images/construction-steps.svg){fig-alt="Four squares showing the steps: centre line with a mark P at one quarter, a crease from the corner O through P, the bottom edge folded onto that crease giving a point Q on the right edge, and a horizontal fold through Q" fig-align="center" width="100%"}
+
+Each case has a shortcut in step 2.
+
+- **Golden.** The line through $O$ and the quarter mark runs on to the midpoint of the top edge, so there is no need to find $P$ at all: pinch the middle of the top edge and crease from the corner to the pinch.
+- **Silver.** $P$ is the centre of the square, so the crease of step 2 is the diagonal, and step 3 is the first fold of the kite base. Every folder has made this crease hundreds of times. It lands on the opposite edge at $\sqrt2 - 1$, the short side of the silver rectangle.
+- **Bronze.** Here $P$ has to be found: pinch the centre of the centre line, then fold the right edge to that pinch for the three-quarter mark.
+
+From a 15 cm square the strips come out 9.27 cm, 6.21 cm and 4.54 cm wide. The bronze one is narrow, so start from a bigger sheet if you plan to fold anything from it.
+
+Nothing stops at three. Put $P$ at the right-hand end of the centre line ($n=4$) and the same folds give $1/\sigma_4 = \sqrt5 - 2$, which is the golden ratio again in disguise: $\sigma_4 = 2+\sqrt5 = \varphi^3$. This is no accident. Every odd power of the golden ratio is a metallic mean, and the next one, $\varphi^5$, is $\sigma_{11}$. Extend the centre line beyond the sheet in your head and it becomes a ruler: every quarter of a side along it is the next metallic mean.
+
+![The centre line as a ruler. Grey: the creases of step 2 through the marks $n = 1, 2, 3, 4$. Orange: the creases of step 3, which reach the right edge at height $1/\sigma_n$.](images/midline-ruler.svg){fig-alt="A square with four marks on its horizontal centre line; lines from the bottom left corner through the marks, and four bisecting creases reaching the right edge at heights 0.618, 0.414, 0.303 and 0.236" fig-align="center" width="70%"}
+
+## Why it works
+
+The proof needs one pair of similar triangles, and it is the same for every $n$.
+
+Let $B$ be the bottom right corner, and let the crease of step 2 meet the line of the right edge at $R$. That crease climbs half a side while it runs $n/4$ of a side, so $R$ is at height $2/n$. (For the golden rectangle $R$ is above the sheet, at height 2. The argument does not mind.) Triangle $OBR$ has a right angle at $B$ and sides
+
+$$
+OB = 1, \qquad BR = \frac{2}{n}, \qquad OR = \frac{\sqrt{n^2+4}}{n}.
+$$
+
+Step 3 folds $B$ to a point $B'$ on $OR$. A fold preserves lengths and angles, so $OB' = OB = 1$, the segment $QB'$ has the length $h$ of $QB$, and the angle at $B'$ is a right angle like the one at $B$.
+
+![The figure for $n = 3$. The fold along $OQ$ carries $B$ to $B'$; the shaded triangle is similar to $OBR$.](images/why-it-works.svg){fig-alt="A square with the crease OQ, the line OR, the point B' on OR, and the small right triangle Q B' R shaded" fig-align="center" width="55%"}
+
+Triangles $QB'R$ and $OBR$ are both right-angled and share the angle at $R$, so they are similar:
+
+$$
+\frac{QB'}{B'R} = \frac{OB}{BR}
+\quad\Longrightarrow\quad
+\frac{h}{OR - 1} = \frac{n}{2}
+\quad\Longrightarrow\quad
+h = \frac{\sqrt{n^2+4} - n}{2}.
+$$
+
+Multiply $h$ by $\sigma_n$ and you get $\big((n^2+4) - n^2\big)/4 = 1$. So $h = 1/\sigma_n$, and the strip of step 4 is $1$ by $1/\sigma_n$.
+
+Readers who know their trigonometry will recognise the half-angle formula for the tangent: the crease of step 2 has slope $2/n$, and halving its angle gives slope $1/\sigma_n$. In symbols, $\sigma_n = \cot\big(\tfrac12 \arctan \tfrac2n\big)$, a known identity for the metallic means; steps 2 and 3 are that identity carried out on paper. For a class that has just met similar triangles, the version above is enough, and each student can check the result on the paper in hand.
+
+## Checking the fold
+
+The definition gives a test that needs no ruler. Cut the strip free, or fold the rest of the sheet behind. Fold a short edge down onto a long edge to mark off a square, $n$ times over, and look at what is left. Lay that leftover in a corner of the full rectangle, turned a quarter turn. If the fold was accurate, its diagonal lies exactly along the diagonal of the whole.
+
+All the error comes from step 3. The crease has to leave the corner $O$ exactly, and the edge has to lie along the reference crease for its whole length, not only near the corner.
+
+If you would rather work on a grid, the ratios of neighbouring terms in three integer sequences close in on the three rectangles: Fibonacci for gold (8 : 5, 13 : 8), Pell for silver (12 : 5, 29 : 12), and 1, 3, 10, 33, 109 for bronze (10 : 3, 33 : 10). Each sequence follows the rule of its rectangle: the next term is $n$ times the last one plus the one before.
+
+## What they are good for
+
+**Golden.** $\varphi$ is the ratio of diagonal to side in a regular pentagon, which is why this rectangle turns up wherever fivefold symmetry does. The best model to make with it takes three: slot three golden rectangles through one another at right angles, and their twelve corners are the vertices of a regular icosahedron.
+
+**Silver.** $1+\sqrt2$ is the ratio of the width of a regular octagon to its side, and its geometry is the $22.5^\circ$ geometry of the bird base. It also reconciles the two podiums. Cut a square off the end of an A4 sheet, the folders' silver rectangle. The piece left over measures $1$ by $\sqrt2 - 1$, and that is the mathematicians' silver rectangle.
+
+**Bronze.** There is no regular polygon behind this one, and it has none of the history of the other two. It earns its place by the family resemblance: three squares and a small copy of itself.
+
+## Square roots only
+
+Every fold in this post brings a point onto a point or a line onto a line, and folds of that kind never get past square roots. That is enough for the whole metallic family, since $\sigma_n$ contains nothing worse than $\sqrt{n^2+4}$. A rectangle of proportion $1:\sqrt[3]{2}$ is out of their reach. It needs the fold that puts two points onto two lines at once, the one at the centre of [Justin's 1986 paper](/blog/who-listed-the-origami-axioms-first/), and it is a subject for another post.
+
+## References
+
+- Vera W. de Spinadel, "The family of metallic means", *Visual Mathematics* 1, no. 3 (1999).
+- Vera W. de Spinadel, "The metallic means and design", in K. Williams (ed.), *Nexus II: Architecture and Mathematics*, 1998, 141–157.
+- ["Metallic mean"](https://en.wikipedia.org/wiki/Metallic_mean), Wikipedia, for powers, recurrences and the link with Pythagorean triples.
+- John Cunliffe, *The Silver Rectangle*, British Origami Society, Booklet 21.
+- David Mitchell, *Mathematical Origami*, Tarquin, 1997; second edition 2017. His site [Origami Heaven](https://origamiheaven.com/usefulrectangles.htm) has a page on the rectangles used in modular folding.

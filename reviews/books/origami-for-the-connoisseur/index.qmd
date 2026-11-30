@@ -1,0 +1,48 @@
+---
+title: "Origami for the Connoisseur, by Kunihiko Kasahara and Toshie Takahama"
+description: "The 1985 book that put Haga's theorem, Kawasaki's iso-area folding, the Sonobe module and Montroll's Stegosaurus between the same covers. Forty years on it is still the best single argument that origami and mathematics are one subject."
+date: 2026-12-01
+author-reviewed: "Kunihiko Kasahara & Toshie Takahama"
+rating: "★★★★★"
+level: "Intermediate to advanced folder"
+categories: [geometry, polyhedra, modular, design, classic]
+image: images/connoisseur-editions.png
+aliases:
+  - /best-origami-book-origami-for-the-connoisseur.html
+  - /best-origami-book-origami-for-the-connoisseur/
+---
+
+
+![Left to right: the 1987 English edition (Kawasaki's Fox on the cover), the 1998 revised edition (Kawasaki's Rose), and the Japanese original, *Top Origami* (1985), volume II of the *Viva! Origami* series, with Montroll's Stegosaurus.](images/connoisseur-editions.png){fig-alt="Three book covers: the 1987 and 1998 English editions of Origami for the Connoisseur and the Japanese original Top Origami, showing a folded fox, roses and a stegosaurus" fig-align="center" width="100%"}
+
+**What it is.** Japan Publications, 1987, 167 pages, large format; a second, revised printing came out in 1998 and is the one still found new. The English text is a translation of *Top Origami* (Sanrio, 1985), the second of four Japanese anthologies that Kasahara edited in the 1980s: *Viva Origami* (1983, built around Jun Maekawa's work), *Top Origami* (1985, written by Kasahara under Takahama's editorship), and the pair *Origami, La Era Nueva* and *Origami, El Mundo Nuevo* (1989, with Spanish titles on Japanese books). The series is where the Japanese "new origami" of the 1980s was first collected, and *Top Origami* is its centre.
+
+The book has two chapters, and they are two books.
+
+- **Chapter 1, "The beauty and delight of geometric forms"**, is Kasahara's. It opens with Froebel's square and Maekawa's Hourglass, then does something no origami book had done before: it states theorems. Haga's theorem on folding a corner to the midpoint of the opposite edge, and the Fushimis' extension of it to fifths and ninths; Kawasaki's theorem on the angles at a flat-folded vertex; and a long sequence on iso-area folding, Kawasaki's method for models whose two faces are indistinguishable, from two coasters through the Kawasaki Cubes to an octahedron folded from a hexagon. Then the polyhedra: the Sonobe module and Kasahara's bicolour "diabolo" variation of it, the multimodular sphere, Haga's regular polyhedra from single squares (the tetrahedron that Haga, Kasahara and Maekawa each found independently; the HK cube), the Fujimoto and Hosoya cubes, Fuse's Tomoko unit and Rotating Tetrahedron, Matsumoto's Rotating Ring of Cubes, and Maekawa's seven geometric forms with their crease patterns.
+- **Chapter 2, "Creases have messages to make"**, is Takahama's selection of representational work: Kawasaki's Kitten, Fox and Rose, Maekawa's Clapper Rail and Malay Tapir, Montroll's Goose, Pelican, Ground Beetle, Ramphorhynchus and Stegosaurus, Engel's Kangaroo and Giraffe, Brill's Horse (his Bottle and Lidded Cube Box are in chapter 1), Takahama's own Camellia, and Kawasaki's shells and vegetables, including a flower-cut hard-boiled egg.
+
+Diagrams are in the Yoshizawa–Randlett system, clean and generous with intermediate steps. Several of the geometric models are given as crease patterns rather than sequences, which in 1985 was itself a statement about how the authors thought origami should be read.
+
+**Who it is for.** The title is honest. You should already fold confidently from diagrams: the book assumes the bases and does not pause for them, and the Montroll and Kawasaki animals in chapter 2 are long. But "connoisseur" does not mean "expert": most of chapter 1 is modular or geometric folding where every step is simple and the difficulty is in the idea, and that half is open to anyone who can fold a Sonobe unit. It is the best book I know for a mathematically minded teenager, a mathematics teacher who wants folding with content, or a folder who has done the animals and wants to know what else paper can say.
+
+**What is good.** I bought my first copy in Nagoya, around 1989, where I was doing my graduate studies and had just discovered Tomoko Fuse's boxes, and I have been reading it for nearly forty years. Three things keep me coming back.
+
+First, it is the book where origami and mathematics stop being neighbours. Before *Top Origami*, the mathematics of folding lived in journals and the models lived in craft books. Kasahara put Haga's theorem on the page facing the fold that uses it, and the Kawasaki theorem next to the models that satisfy it, and let the reader see that the proof and the model are the same object. The construction I use in [golden, silver and bronze rectangles from a square](/blog/golden-silver-bronze-rectangles/), a corner folded to a mark on the centre line, is Haga's move, and I learned it here. The same goes for the field of "folding to divide": the section called *The meaning of dividing* is a small course in why the thirds, fifths and sevenths that folders take for granted actually come out exact.
+
+![Pages 18–19, *The meaning of dividing*: Haga's theorem and its 3:4:5 triangles, the Fushimis' extension to five and nine equal parts, a "brain tickler" that divides a side into sevenths, and the Tsurifune, a chain of cranes from the *Sembazuru Orikata* of 1797, whose paper must first be divided into sevenths.](images/haga-theorem.png){fig-alt="A two-page spread from Origami for the Connoisseur with diagrams of Haga's theorem, its extensions, a folding puzzle, and a chain of folded cranes" fig-align="center" width="100%"}
+
+Second, iso-area folding. Kawasaki's idea, that a model can be designed so that both faces of the paper appear in equal measure and the finished object looks the same from either side, is a design constraint with real mathematical content, and this is still the only book that teaches it from the first example to the cubes. If you want to understand two-colour design, which is a thread I keep pulling on this site, chapter 1 is where it starts.
+
+Third, the cast. Maekawa, Kawasaki, Fuse, Haga, Fujimoto, Hosoya, Sonobe, Fushimi, Montroll, Engel, Brill: in 1985 this was a snapshot of the people who were about to define the next thirty years, taken before most of them had books of their own in English. Reading it now, you can watch the ideas arrive: Maekawa's crease-pattern thinking before *Genuine Origami*, Fuse's units before her box books, Kawasaki's rose before it became the most-folded flower in the world.
+
+**What is missing.** The mathematics is shown, not proved: Haga's and Kawasaki's theorems are stated with a figure, and a reader who wants the argument has to supply it or go to Hull's [*Origametry*](/reviews/books/origametry-hull/). That is the right choice for a folding book, but it means the two halves of the book never quite talk to each other; chapter 2 could have used a page on why Kawasaki's animals are designed the way they are. The crease patterns for Maekawa's geometric forms are given without folding guidance, which stops some readers at exactly the point where the book is most original. And the English prose is translated close to the Japanese, with an earnestness ("brain ticklers", "the origami ideal") that reads oddly now; it never gets in the way of the diagrams.
+
+The contributors are also all Japanese or American (Montroll and Engel are the Americans), with David Brill from England as the single exception; and there is nothing on tessellations, curved folds or computational design, because in 1985 those fields barely existed. The book is not dated by this; it is simply the book of its moment, and the moment was a good one.
+
+**Verdict.** Five stars, and the book I would keep if I could keep one. It is the clearest statement in print that a fold is a theorem you can hold, and it taught that to a generation of designers before any of them wrote it down themselves. Not a first book; the perfect third one.
+
+**Where to buy.** Both the [1987 edition](https://www.amazon.com/dp/B01FKS6TMY) and the [1998 revised edition](https://www.amazon.com/dp/4817090022) are sold, new and used, on Amazon. *Top Origami* and the rest of the Japanese series are out of print; copies appear on Japanese second-hand sites from time to time and are worth the hunt for the colour photographs alone. 
+
+**Other books by Kasahara in English.** *Creative Origami* (1967), the one that made his name abroad; *Origami Omnibus* (1988), the biggest and best-known; *Amazing Origami* (2002) and *Extreme Origami* (2003), both lighter. *Origami Omnibus* is the one to buy after this.
+

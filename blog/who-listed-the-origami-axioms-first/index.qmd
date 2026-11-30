@@ -23,13 +23,13 @@ Most of the paper is about one fold: bring two given points onto two given lines
 
 | Justin | Operation | Condition | Result | Folds | Hull | Usual no. |
 |:--:|:--|:--|:--|:--:|:--:|:--:|
-| ① | $(P\to P,\ P'\to P')$ | $P\neq P'$ | line $PP'$ | 1 | O1 | 1 |
+| ① | $(P\to P, P'\to P')$ | $P\neq P'$ | line $PP'$ | 1 | O1 | 1 |
 | ② | $(P\to P')$ | $P\neq P'$ | perpendicular bisector of $PP'$ | 1 | O3 | 2 |
-| ③ | $(P\to P,\ D\to D)$ | none | perpendicular from $P$ to $D$ | 1, 2 | O5 | 4 |
-| ④ | $(P\to D,\ D'\to D')$ | not ($P\in D$ and $D\parallel D'$) | projection of $P$ on $D$ parallel to $D'$ | 0, 1 | O8 | 7 |
+| ③ | $(P\to P, D\to D)$ | none | perpendicular from $P$ to $D$ | 1, 2 | O5 | 4 |
+| ④ | $(P\to D, D'\to D')$ | not ($P\in D$ and $D\parallel D'$) | projection of $P$ on $D$ parallel to $D'$ | 0, 1 | O8 | 7 |
 | ⑤ | $(D\to D')$ | $D\neq D'$ | bisectors of $D$, $D'$ | 1, 2 | O4 | 3 |
-| ⑥ | $(P\to D,\ P'\to P')$ | not ($P=P'\in D$) | solves a quadratic | 0, 1, 2 | O6 | 5 |
-| ⑦ | $(P\to D,\ P'\to D')$ | three conditions excluding degenerate positions | solves a cubic | 0, 1, 2, 3 | O7 | 6 |
+| ⑥ | $(P\to D, P'\to P')$ | not ($P=P'\in D$) | solves a quadratic | 0, 1, 2 | O6 | 5 |
+| ⑦ | $(P\to D, P'\to D')$ | three conditions excluding degenerate positions | solves a cubic | 0, 1, 2, 3 | O7 | 6 |
 
 : Justin's table (1986, p. 15), translated. The last two columns give the same operation in Hull's *Origametry* and in the numbering most papers use. {.striped}
 
@@ -106,7 +106,7 @@ Operation ⑥ with the point $P'$ left free makes a good first lesson. Draw a li
 
 ## References
 
-- Jacques Justin, "Résolution par le pliage de l'équation du troisième degré et applications géométriques", *L'Ouvert* 42 (March 1986) 9–19. [Scan at IREM de Strasbourg](https://mathinfo.unistra.fr/websites/math-info/irem/Publications/L_Ouvert/n042/o_42_9-19.pdf). Reprinted in the Ferrara proceedings (1989), 251–261.
+- Jacques Justin, "Résolution par le pliage de l'équation du troisième degré et applications géométriques", *L'Ouvert* 42 (March 1986) 9–19. Reprinted in the Ferrara proceedings (1989), 251–261.
 - Jacques Justin, "Pliage et mathématiques", parts 6 and 7, *Le Pli* 19 and 20 (1984). Cited from Friedman.
 - Margherita Piazzolla Beloch, "Sul metodo del ripiegamento della carta per la risoluzione dei problemi geometrici", *Periodico di Matematiche* (4) 16 (1936) 104–108.
 - Robert C. Yates, *Tools: A Mathematical Sketch and Model Book*, Louisiana State University, 1941, 54–64; revised as *Geometrical Tools*, Educational Publishers, 1949. [Scan at HathiTrust](https://catalog.hathitrust.org/Record/000658846).

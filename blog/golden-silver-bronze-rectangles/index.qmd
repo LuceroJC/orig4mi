@@ -6,7 +6,7 @@ categories: [fold, mathematics, constructions]
 image: images/rectangles-color.png
 ---
 
-![](images/rectangles-color.png){fig-alt="The three rectangles: gloden, silver, and bronze" fig-align="center" width="100%"}
+![](images/rectangles-color.png){fig-alt="The three rectangles: gloden, silver, and bronze" fig-align="center" width="80%"}
 
 
 ## Two sets of medals

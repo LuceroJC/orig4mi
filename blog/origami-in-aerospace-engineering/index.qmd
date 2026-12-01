@@ -1,0 +1,180 @@
+---
+title: "Origami in aerospace: from the Miura fold to OrigamiSat-2"
+description: "In May 2026 a satellite the size of a loaf of bread unfolded a half-metre antenna in orbit and sent home a photograph through it. The fold behind it, the fold that came before it, what NASA is folding now, and how to fold both patterns yourself."
+date: 2026-11-30
+categories: [discover, engineering, space]
+image: images/jpl-origami-designs.jpg
+aliases:
+  - /origami-in-aerospace-engineering.html
+  - /origami-in-aerospace-engineering/
+---
+
+![Some examples of origami designs at JPL. Engineers are exploring this ancient art form to create folding spacecraft. Credit: [NASA/JPL-Caltech](https://www.jpl.nasa.gov/news/what-looks-good-on-paper-may-look-good-in-space/).](images/jpl-origami-designs.jpg){fig-alt="A table covered with folded models in white paper, silver film and black film. Most are flashers: sheets with spiral pleats wound around an open central ring, in sizes from a few centimetres to half a metre." fig-align="center" width="100%"}
+
+## Ten minutes over Tokyo
+
+On Saturday 23 May 2026, at 13:56 Japan time, a satellite the size of a loaf of bread let go of a square of film as thin as a hair. The film had spent a month in orbit folded into a block ten centimetres on a side. It opened to a square fifty centimetres on a side: twenty-five times the area. Less than an hour later the satellite came over the horizon at the Institute of Science Tokyo, where about thirty students had taken turns building it, and during the ten minutes it stayed in view it sent down data through the thing it had just unfolded. One of the pictures that followed shows the antenna itself against the curve of the Earth.
+
+The satellite is called OrigamiSat-2, and the name is accurate. The film was folded along a crease pattern that folders have known for decades and call the *flasher*.
+
+This article is about the folds that go to space: what has actually flown, what NASA and others are folding now, the geometry that makes it work, and the places where paper stops being a good guide.
+
+## The problem is the rocket
+
+Everything that goes to orbit rides inside a fairing, the hollow nose of the rocket, and for most of the space age the widest fairings have been about five metres across. Everything we want up there is bigger than that. A solar array wants area, because power is proportional to area. An antenna wants aperture, because the data rate and the sharpness of the beam depend on it. A telescope wants a mirror wider than the rocket and a sunshade wider than the mirror.
+
+So spacecraft are folded, and the folding has to be undone by a machine that nobody can reach. The requirements are easy to state and hard to meet at once:
+
+- pack small, with no wasted volume;
+- open with as few motors as possible, since every motor is mass and a way to fail;
+- open the same way every time, with no chance of the wrong fold going first;
+- do not tear, jam or crease the working surface.
+
+Read that list again as a folder. It is a description of a good collapsible model: one that opens with a single pull and cannot be opened wrong.
+
+## Miura's answer: one sheet, one motion
+
+Fold a road map the usual way, in half and in half again at right angles, and you get two families of creases that know nothing of each other. Each can be folded in either direction, which is why the map never goes back the way it came, and the paper piles up and eventually splits where the creases cross.
+
+In 1970 Koryo Miura, an astrophysicist at the University of Tokyo's space institute, tilted one family of creases by a few degrees. The straight lines in one direction stay straight; the lines in the other direction become zigzags; the rectangles become parallelograms.
+
+![The Miura fold as a crease pattern. Every facet is the same parallelogram, with sides $a$ and $b$ and acute angle $\gamma$. Zigzag creases are all mountain or all valley; the straight creases alternate.](images/miura-crease-pattern.png){fig-alt="A grid of identical parallelograms. Horizontal zigzag creases alternate between mountain (orange, dash-dot) and valley (blue, dashed); along each vertical straight crease the segments alternate between mountain and valley." fig-align="center" width="70%"}
+
+That small change does three things.
+
+First, every vertex now has four creases, three of one kind and one of the other, and the four angles around it are $\gamma$, $\pi-\gamma$, $\pi-\gamma$, $\gamma$. Opposite angles add up to $\pi$, which is Kawasaki's condition for folding flat, and the three-to-one split is what Maekawa's theorem requires.
+
+Second, a vertex with four creases has exactly one way to move. Fold one crease by some amount and the other three are forced. Since each vertex shares creases with its neighbours, the whole sheet has one way to move, however many facets it has. A sheet of a thousand panels and a sheet of four open by the same single motion, and neither can get the order wrong, because there is no order. Engineers count degrees of freedom the way accountants count liabilities, and this pattern has one.
+
+Third, the facets do not bend. The parallelograms stay flat and rigid from fully open to fully closed and all the motion is at the creases. That is the difference between folding paper and folding a solar array: you can replace the facets with stiff panels and the creases with hinges.
+
+The motion can be written down exactly. Let $\theta$ be the angle between the facets and the base plane, from $0$ for the flat sheet to $\pi/2$ for the closed pack. Each cell of the pattern then has height $H$, half-width $S$ and half-length $L$:
+
+$$
+H = a\,\sin\theta\,\sin\gamma, \qquad
+S = \frac{b\,\cos\theta\,\tan\gamma}{\sqrt{1+\cos^2\theta\,\tan^2\gamma}}, \qquad
+L = a\sqrt{1-\sin^2\theta\,\sin^2\gamma}.
+$$
+
+As $\theta$ grows, $S$ and $L$ both shrink. The sheet gets narrower *and* shorter at once, which is why you can open a Miura-folded map by pulling two opposite corners: stretch it in one direction and it spreads in the other. Materials people call this a negative Poisson's ratio and build metamaterials on it. At $\theta=\pi/2$ the width is zero and what remains is a stack of facets, each shifted a little from the one below, so that the vertices do not sit on top of one another and the thickness is spread out.
+
+![The same sheet at three stages of folding, computed from the formulas above. The facets stay flat and rigid; only the fold angle $\theta$ changes.](images/miura-folding.png){fig-alt="Three perspective views of a Miura-folded sheet of 48 parallelograms: nearly flat at 12 degrees, corrugated at 45 degrees, and nearly closed at 75 degrees, where it is both narrower and shorter." fig-align="center" width="100%"}
+
+Miura meant the fold for space from the beginning, and it got there. Japan's Space Flyer Unit, launched in March 1995 and brought home by the shuttle *Endeavour* the following January, carried an experimental array that opened from a Miura fold. For years it was the one flown example anyone could point to.
+
+![The Japanese Space Flyer Unit photographed from the approaching space shuttle *Endeavour* during mission STS-72. [NASA](https://commons.wikimedia.org/wiki/File:STS072-720-042.jpg), public domain, via Wikimedia Commons.](images/space-flyer-seen-from-endeavour.jpg){fig-alt="An octagonal satellite wrapped in gold foil against black space, with a long, dark red solar array extended on each side." fig-align="center" width="90%"}
+
+
+## The flasher: wrap it around the spacecraft
+
+The Miura fold collapses a sheet into a flat stack. Spacecraft are more often cylinders, and for a cylinder there is a better idea: wind the sheet around a hub.
+
+The flasher does that. Its creases run out from a central polygon in spiral arms, and when it closes, the sheet rotates and wraps itself around the centre like a camera iris. Folders know it from the work of Jeremy Shafer and Chris Palmer in the 1990s; it sits on many shelves as a paper toy that blooms when you twist it.
+
+In 2014 Brian Trease at NASA's Jet Propulsion Laboratory, Shannon Zirbel, Larry Howell and Spencer Magleby at Brigham Young University, and the origami designer Robert Lang used it for a solar array. Their design is 2.7 metres across when wrapped around the spacecraft and 25 metres when open; the tabletop prototype, at one-twentieth scale, opens to 1.25 metres. The hard part was not the pattern. A flasher folded from paper cheats: the paper stretches and bends a little as it winds. Solar panels do not, so the team had to work out how to let panels about a centimetre thick wind around a hub without colliding, and that paper on thickness is still the one everybody cites.
+
+JPL's other flasher is stranger. The Starshade is a 26-metre flower that would fly tens of thousands of kilometres in front of a space telescope and put the telescope in the shadow of a star, so that the star's planets can be seen beside it. The central disc, ten metres across, is covered by an opaque shield that folds as a flasher. Manan Arya, who designed much of the folding, was known at JPL as the origamist in chief, and described the job in a sentence I like: looking at something on paper and asking, "Can we fly this?" A full-size ten-metre disc has been opened and closed repeatedly on the ground and lands within its tolerances each time. As I write, though, the Starshade is a technology programme and has no launch date. You can fold the shield yourself: JPL publishes the pattern as a [printable template](https://www.jpl.nasa.gov/edu/resources/project/space-origami-make-your-own-starshade/), and I come back to it at the end.
+
+::: {layout="[56,44]" layout-valign="bottom"}
+![A 10-m prototype of the starshade's inner disk is demonstrated at NASA's Jet Propulsion Laboratory. Credit: [NASA/JPL-Caltech](https://science.nasa.gov/technology/technology-stories/starshade-enable-first-images-earth-sized-exoplanets).](images/starshade-inner-disk.webp){fig-alt="A laboratory hall with a ring truss ten metres across standing on the floor around a central hub, and four gold, leaf-shaped petals attached to its near side."}
+
+![The bare bones of the first prototype starshade by NASA's Jet Propulsion Laboratory, Pasadena, California. Credit: [NASA/JPL-Caltech/NGAS/Princeton](https://www.jpl.nasa.gov/images/pia20903-starshade-prototype/).](images/starshade-petals-pia20903.jpg){fig-alt="A black ring truss with thin spokes to a central drum, seen from above in a white hall, with four skeletal petals of black lattice pointing outward along the floor."}
+:::
+
+Arya tells the story himself in a seven-minute report by Global News: the glare problem the Starshade is meant to solve and the solar sails that first led him to origami (he calls it the suitcase problem).
+
+```{=html}
+<div class="quarto-video ratio ratio-16x9">
+<iframe src="https://www.youtube.com/embed/NgEv8StB4F4" title="How origami is helping NASA in space exploration (Global News)" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" frameborder="0"></iframe>
+</div>
+```
+
+[Watch on YouTube](https://www.youtube.com/watch?v=NgEv8StB4F4) if the player does not load.
+
+Which brings us back to OrigamiSat-2. Its antenna is a flasher too: two layers of film, 64 grams with the mechanism, packed in a space of 10 × 10 × 6 cm and pulled open at the four corners by shape-memory booms that work like the springs of a pop-up book. Takashi Tomura's laboratory designed the antenna and Hiraku Sakamoto's the structure. And they used the opened sheet twice. Mounted on the same membrane are thin-film perovskite solar cells, and on 10 September 2026 those cells fed power to the satellite, which the Japanese space agency JAXA reports as a first for that kind of cell. A folded sheet in orbit is real estate, and once it is open you can put more than one thing on it.
+
+## What is being folded now
+
+A year of news, sorted by how far each thing is from flying.
+
+**In orbit.** OrigamiSat-2, above. The team is already planning OrigamiSat-3, with an antenna that can steer its beam.
+
+**In the laboratory, heading for flight.** At NASA's Goddard Space Flight Center, Mark Stephen's group is building a lidar telescope called MODeL-T with Penn State and Howell's laboratory at Brigham Young. Its lens is flat, made of more than fifty segments that fold into a cube and open into a star 1.8 metres across. The telescope it would replace, on the ICESat-2 satellite, has a one-metre mirror and takes four times the volume. The Brigham Young group has also finished a five-year antenna project for the US Air Force in which magnets hold the opened panels flat, because ordinary hinges do badly in the conditions of space.
+
+![Foldable lidar receiver: a prototype origami-pattern deployment sequence is demonstrated by graduate students Brandon Sargent (left) and Carolina Wright (right) of Brigham Young University. It shows the large expansion capability and the flexibility in the overall architecture. Image credit: [Brigham Young University / Larry L. Howell](https://www.nasa.gov/image-detail/2106-33-136/).](images/foldable-lidar-receiver.jpg){fig-alt="Two people against a black background hold between them a half-opened flasher made of white rectangular frames, spiralling out from a central opening." fig-align="center" width="90%"}
+
+**On paper, literally.** At the University of Illinois, Xin Ning and his students wanted a foldable waveguide, the metal pipe that carries microwave power from one part of a satellite to another, and which is normally rigid, heavy and bolted together with flanges. They started from a brown paper shopping bag, whose bottom folds flat and opens into a rectangle. Their prototypes are printed paper laminated with kitchen aluminium foil, and the later ones are bellows that twist a quarter turn as they extend. The work appeared in *Communications Engineering* and was announced in February 2026.
+
+![Foldable and deployable origami straight electromagnetic waveguides. Fig. 1 of N. Ashok, S. Suk, S. G. Bilén and X. Ning, "Shape-morphable origami electromagnetic waveguides", *Communications Engineering* 4, 208 (2025), [doi:10.1038/s44172-025-00539-7](https://doi.org/10.1038/s44172-025-00539-7), reproduced unchanged under a [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) licence.](images/origami-waveguides-fig1.webp){fig-alt="Seven panels. Top: a rigid aluminium waveguide, a rectangular tube between two round flanges, with its diagram and a flat transmission curve. Below: a white folded-paper tube between the same flanges, shown extended and pressed flat by hand, and drawings of the fully deployed, intermediate and fully folded states." fig-align="center" width="85%"}
+
+**In the computer.** At JPL, Serena Ferraro with Arya (now at Stanford) and Connie Liou are designing the shroud of a future telescope, the tube of blanket that keeps stray light and heat off the optics. Their answer is two Kresling tubes, one inside the other. The Kresling pattern is what you get when you twist a paper cylinder until it buckles: a ring of slanted triangles that collapses flat with a turn. Nesting two of them gives a double wall that folds down together and stays light-tight. The target is the kind of telescope NASA calls the Habitable Worlds Observatory, planned for the 2040s.
+
+Notice the patterns: Miura, flasher, Kresling, bellows. All four were on folders' tables before they were in engineering journals.
+
+## Where the paper analogy breaks
+
+Three places, and they are where most of the engineering goes.
+
+**Thickness.** The mathematics above assumes a sheet with no thickness. A solar panel is a centimetre thick, and a stack of a hundred of them is a metre. Thick panels collide where thin paper would pass through itself, so the hinges must be moved off the centre plane, or the panels tapered, or the vertices replaced by small linkages. Tomohiro Tachi, the Brigham Young group, and Yan Chen and Zhong You have each given a method, and none is free: you pay in gaps, in extra parts, or in a pack that is no longer flat.
+
+**Creases.** Paper remembers a crease, which is what makes it foldable. Film remembers it too, and a creased antenna is a worse antenna and a creased sunshade a weaker one. So membranes are often folded on soft radii rather than sharp lines, and then the mathematics of rigid facets is only an approximation. The Illinois group met another version of this: their waveguide opened easily until the creases pulled flat, and then the force needed rose sharply, enough to tear it. A fold that is easy at the start can be very stiff at the end.
+
+**Gravity, and the single chance.** A structure designed for free fall cannot hold its own weight on the ground, so every test hangs it from cables that are themselves a source of error. And in orbit there is one try. OrigamiSat-2 has a predecessor, launched in 2019, whose membrane never worked as an antenna. The second one took seven more years.
+
+So it is too early to say that origami is revolutionising aerospace. Very little origami has flown. What has changed in the last few years is that the short list is growing, and that the people adding to it now publish the crease pattern.
+
+## Fold it yourself
+
+**The Miura fold** takes five minutes and a sheet of office paper.
+
+1. Fold the sheet into five equal strips along its length, as an accordion: mountain, valley, mountain, valley.
+2. Keep it folded, as a strip five layers thick. Fold one end over at a slight slant, so that the short edge makes an angle of about six degrees with the long edge of the strip instead of lying along it.
+3. Fold the strip back the other way, so that it runs parallel to the first section again; the new crease will be parallel to the first one. Go on, back and forth, until the strip is used up: seven sections is about right. Folded, the strip looks like a flattened zigzag.
+4. Unfold everything. You will see the zigzags.
+5. Now refold. Make the first zigzag all mountain, the next all valley, and so on. The straight creases will sort themselves out, half of them reversing direction as you go. Squeeze the sheet together from both sides at once.
+6. Take two opposite corners and pull.
+
+Then try to open it in the wrong order. You cannot, and that is what Miura saw.
+
+Ian Bain's 1980 article for *New Scientist*, "[The Miura-Ori map](https://www.britishorigami.org/cp-resource/the-miura-ori-map/)", reproduced by the British Origami Society, is still the best short account.
+
+**The flasher** is harder to lay out by hand, and there is no need to: NASA's Jet Propulsion Laboratory has a tutorial, "[Space Origami: Make Your Own Starshade](https://www.jpl.nasa.gov/edu/resources/project/space-origami-make-your-own-starshade/)", with a printable template of the Starshade's optical shield, the one described above. Print it in colour, on A3 or 11 × 17 inch paper if you can, which makes the folding easier. Score the lines with an empty ballpoint pen before folding; it takes under half an hour. What you end up with is the shield in its launch configuration, wound around the hub. Pull the edges gently outward and watch it rotate as it opens. That rotation is the thing to notice: in the Miura fold every facet translates, and in the flasher every facet also turns about the centre, which is what lets the sheet wrap around a cylinder.
+
+## Sources
+
+**The Miura fold**
+
+- Koryo Miura, "Method of packaging and deployment of large membranes in space", Institute of Space and Astronautical Science Report 618 (1985).
+- Mark Schenk and Simon D. Guest, "Geometry of Miura-folded metamaterials", *PNAS* 110 (2013) 3276–3281. The cell formulas above are theirs.
+- Ian Bain, "[The Miura-Ori map](https://www.britishorigami.org/cp-resource/the-miura-ori-map/)", *New Scientist*, 1980.
+
+**Flashers, solar arrays and the Starshade**
+
+- Shannon A. Zirbel, Robert J. Lang, Mark W. Thomson and others, "Accommodating thickness in origami-based deployable arrays", *Journal of Mechanical Design* 135 (2013) 111005.
+- NASA Jet Propulsion Laboratory, "[Solar power, origami-style](https://www.jpl.nasa.gov/news/solar-power-origami-style/)", August 2014.
+- NASA Jet Propulsion Laboratory, "[What looks good on paper may look good in space](https://www.jpl.nasa.gov/news/what-looks-good-on-paper-may-look-good-in-space/)", 22 September 2017.
+- Manan Arya and others, "Demonstration of deployment repeatability of key subsystems of a furled starshade architecture", *Journal of Astronomical Telescopes, Instruments, and Systems* 7 (2021) 021202.
+- NASA JPL Education, "[Space Origami: Make Your Own Starshade](https://www.jpl.nasa.gov/edu/resources/project/space-origami-make-your-own-starshade/)": printable flasher template and folding instructions.
+
+**OrigamiSat-2**
+
+- Institute of Science Tokyo, "[Ten minutes at a time: OrigamiSat-2 tests an origami-inspired antenna in space](https://www.isct.ac.jp/en/news/mpidrh2c1g2k)", 2026.
+- Kodai Suzuki, Takashi Tomura and others, "A 5.8-GHz-band origami deployable reflectarray antenna for CubeSats", *IEEE Transactions on Antennas and Propagation* 74 (4), April 2026; [press release](https://www.eurekalert.org/news-releases/1125303).
+- JAXA Space Exploration Innovation Hub Center, "[World's first demonstration of satellite bus power supply using perovskite solar cells installed on OrigamiSat-2](https://www.ihub-tansa.jaxa.jp/english/topics_Origamisat2_en.html)", October 2026.
+- The deployment time is from the project's own announcement of 23 May 2026 (@OrigamiSat1).
+
+**Current work**
+
+- NASA Earth Science Technology Office, "[MODeL-T explores origami-inspired foldable flat optics for compact lidar missions](https://esto.nasa.gov/model-t-explores-origami-inspired-foldable-flat-optics-for-compact-lidar-missions/)", 10 February 2025.
+- Brigham Young University, "[Origami-inspired space tech](https://news.byu.edu/intellect/origami-inspired-space-tech-byu-mechanical-engineers-create-deployable-systems-for-nasa-and-u-s-air-force)", January 2025.
+- Nikhil Ashok, Sangwoo Suk, Sven G. Bilén and Xin Ning, "Shape-morphable origami electromagnetic waveguides", *Communications Engineering* (2025), doi:10.1038/s44172-025-00539-7; [University of Illinois news](https://aerospace.illinois.edu/news/80761), 3 February 2026.
+- Serena Ferraro and others, "[Advancing multifunctional and deployable space structures through topology-optimized, origami-inspired design](https://www.jpl.nasa.gov/site/research/media/posters/2025/SP25014p.pdf)", JPL research poster, 2025.
+
+**Thick panels**
+
+- Tomohiro Tachi, "Rigid-foldable thick origami", in *Origami⁵* (CRC Press, 2011).
+- Yan Chen, Rui Peng and Zhong You, "Origami of thick panels", *Science* 349 (2015) 396–400.
+
+---
+
+*Related on orig4mi:* [A history of origami, from ceremony to computation](/history-of-origami) · [Foldscope: a microscope folded from paper](/reviews/products/foldscope/)
